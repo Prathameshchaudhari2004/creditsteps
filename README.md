@@ -242,6 +242,7 @@ Additional static & unit checks verified:
 
 - **Live Demo (GitHub Pages):** https://prathameshchaudhari2004.github.io/creditsteps/
 - **Source Repository:** https://github.com/Prathameshchaudhari2004/creditsteps
+- **Project Presentation (PPTX):** [CreditSteps-SURE-Financial-Prathamesh-Chaudhari.pptx](presentation/CreditSteps-SURE-Financial-Prathamesh-Chaudhari.pptx) *(9-slide deck introducing Asha's baseline scenario and the initial 15-test prototype; upgraded to v2.0 in this repository with 26 passing tests, multi-card planning, and the 8-view dashboard.)*
 
 ### Official References
 
