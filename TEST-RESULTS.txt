@@ -1,0 +1,35 @@
+docs/ and dist/ are in sync (9 files).
+✔ default case, budget and utilisation (6.0544ms)
+✔ partial payment still has an unpaid statement (0.7602ms)
+✔ cash below minimum and EMI pauses simulation (0.4244ms)
+✔ exact funding boundary permits only the minimum (0.5522ms)
+✔ overdue payment takes priority (0.4605ms)
+✔ no card has undefined utilisation (0.3557ms)
+✔ limit required when balance is positive (0.8186ms)
+✔ current balance caps payment (0.4139ms)
+✔ over-limit balances are never silently capped (0.7023ms)
+✔ invalid statement hierarchy rejected (1.125ms)
+✔ negative and decimal money rejected (83.3197ms)
+✔ due date beyond the planning window rejected (0.8018ms)
+✔ requested payment must be feasible (0.9683ms)
+✔ all feasible budgets conserve cash and never overpay (6.7492ms)
+✔ local HTTP round trip and input errors (223.5215ms)
+✔ Asha default sample profile matches PPT specification exactly (4.1726ms)
+✔ all 7 demo profiles are valid and normalize cleanly (12.9021ms)
+✔ target utilisation calculator matches Asha 30% example (0.5029ms)
+✔ target utilisation handles already-met, no-card, paused, and invalid targets (1.0437ms)
+✔ multiple cards combined utilisation, Avalanche vs Snowball, and budget conservation (6.2596ms)
+✔ multi-card validation rejects bad card/loan entries, negative values, and over-limit zero limit (1.6578ms)
+✔ multi-card planner pauses cleanly when budget is below EMIs + minimums or overdue (0.7556ms)
+✔ income shortfall detected when expenses + savings exceed monthly income (0.6338ms)
+✔ credit health analysis returns all explainable fields with zero fake score prediction (0.8907ms)
+✔ roadmap covers all 5 phases and never guarantees score gains (0.8802ms)
+✔ extended REST API endpoints validate inputs, methods, content-types, and return parity (80.8808ms)
+ℹ tests 26
+ℹ suites 0
+ℹ pass 26
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 777.5625

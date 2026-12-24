@@ -1,0 +1,1089 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#103F35">
+  <meta name="description" content="CreditSteps helps Indian users understand credit utilisation, plan affordable repayments, compare multi-card strategies, and build better repayment habits.">
+  <title>Overview Dashboard | CreditSteps</title>
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link visually-hidden">Skip to main content</a>
+
+  <!-- Shared crisp monochrome SVG icon sprite (decorative, aria-hidden) -->
+  <svg aria-hidden="true" class="sprite">
+    <symbol id="i-overview" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></symbol>
+    <symbol id="i-health" viewBox="0 0 24 24"><path d="M3 12h4l3-7 4 14 3-7h4"/></symbol>
+    <symbol id="i-sim" viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h4M12 17h8M14 4v6M8 14v6"/></symbol>
+    <symbol id="i-cards" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2.5"/><path d="M2 10h20M6 15h4"/></symbol>
+    <symbol id="i-roadmap" viewBox="0 0 24 24"><path d="M9 11l3 3 8-8"/><path d="M20 12v6a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h9"/></symbol>
+    <symbol id="i-progress" viewBox="0 0 24 24"><path d="M4 19h16M6 15l4-4 4 3 5-7"/><circle cx="19" cy="7" r="1.5"/></symbol>
+    <symbol id="i-learn" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></symbol>
+    <symbol id="i-settings" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.93 4.93l2.12 2.12M16.95 16.95l2.12 2.12M2 12h3M19 12h3M4.93 19.07l2.12-2.12M16.95 7.05l2.12-2.12"/></symbol>
+    <symbol id="i-edit" viewBox="0 0 24 24"><path d="M4 20l4.5-1L20 7.5 16.5 4 5 15.5 4 20zM14 6.5l3.5 3.5"/></symbol>
+    <symbol id="i-reset" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24"><path d="M3 6h18M8 6V4h8v2M19 6l-1 14H6L5 6M10 11v6M14 11v6"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M4 17v3h16v-3"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2.5"/><path d="M3 10h18M8 3v4M16 3v4M8 15l2.5 2.5L16 12"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2.5"/><path d="M7 10V7a5 5 0 0 1 10 0v3M12 14v3"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 3L2 20h20L12 3zM12 9v4M12 17h.01"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></symbol>
+    <symbol id="i-bank" viewBox="0 0 24 24"><path d="M3 9l9-6 9 6H3zM5 12v6M10 12v6M14 12v6M19 12v6M2 21h20"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M14 3h7v7M10 14L21 3M21 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3l2.2 5.8L20 11l-5.8 2.2L12 19l-2.2-5.8L4 11l5.8-2.2L12 3z"/></symbol>
+    <symbol id="i-undo" viewBox="0 0 24 24"><path d="M9 14L4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 0 1 0 11H11"/></symbol>
+  </svg>
+
+  <div class="app-shell">
+    <!-- Desktop Persistent Sidebar -->
+    <aside class="sidebar" aria-label="Workspace navigation">
+      <div class="sidebar-brand">
+        <img src="./assets/logo.svg" alt="" width="36" height="36" class="brand-mark">
+        <div>
+          <span class="brand-name">CreditSteps</span>
+          <span class="brand-sub">Repayment Planner</span>
+        </div>
+      </div>
+
+      <nav class="side-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><button type="button" class="nav-item" data-view="overview" aria-current="page"><svg class="icon" aria-hidden="true"><use href="#i-overview"/></svg><span>Overview Dashboard</span></button></li>
+          <li><button type="button" class="nav-item" data-view="analysis"><svg class="icon" aria-hidden="true"><use href="#i-health"/></svg><span>Credit Health Analysis</span><span class="nav-badge" id="nav-health-badge" hidden></span></button></li>
+          <li><button type="button" class="nav-item" data-view="simulator"><svg class="icon" aria-hidden="true"><use href="#i-sim"/></svg><span>Payment Simulator</span></button></li>
+          <li><button type="button" class="nav-item" data-view="planner"><svg class="icon" aria-hidden="true"><use href="#i-cards"/></svg><span>Repayment Planner</span></button></li>
+          <li><button type="button" class="nav-item" data-view="roadmap"><svg class="icon" aria-hidden="true"><use href="#i-roadmap"/></svg><span>Improvement Roadmap</span><span class="nav-badge nav-badge-mint" id="nav-roadmap-badge">0%</span></button></li>
+          <li><button type="button" class="nav-item" data-view="progress"><svg class="icon" aria-hidden="true"><use href="#i-progress"/></svg><span>Progress Tracker</span></button></li>
+          <li><button type="button" class="nav-item" data-view="education"><svg class="icon" aria-hidden="true"><use href="#i-learn"/></svg><span>Credit Education</span></button></li>
+          <li><button type="button" class="nav-item" data-view="settings"><svg class="icon" aria-hidden="true"><use href="#i-settings"/></svg><span>Settings</span></button></li>
+        </ul>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="privacy-chip">
+          <svg class="icon" aria-hidden="true"><use href="#i-lock"/></svg>
+          <div>
+            <strong id="sidebar-storage-label">In-Memory Session</strong>
+            <span>No bank login or PAN needed</span>
+          </div>
+        </div>
+        <p class="sidebar-tagline">Understand Your Credit. Plan Your Payments. Build Better Habits.</p>
+      </div>
+    </aside>
+
+    <!-- Mobile Slide-In Navigation Drawer (native modal dialog) -->
+    <dialog class="drawer" id="mobile-drawer" aria-label="Navigation menu">
+      <div class="drawer-scroller">
+        <div class="drawer-sheet">
+          <div class="drawer-head">
+            <div class="sidebar-brand">
+              <img src="./assets/logo.svg" alt="" width="32" height="32" class="brand-mark">
+              <div>
+                <span class="brand-name">CreditSteps</span>
+                <span class="brand-sub">Repayment Planner</span>
+              </div>
+            </div>
+            <button type="button" class="icon-btn icon-btn-light" id="drawer-close" aria-label="Close navigation menu" autofocus>
+              <svg class="icon" aria-hidden="true"><use href="#i-close"/></svg>
+            </button>
+          </div>
+          <nav class="side-nav" aria-label="Mobile navigation">
+            <ul class="nav-list" id="mobile-nav-list">
+              <li><button type="button" class="nav-item" data-view="overview" aria-current="page"><svg class="icon" aria-hidden="true"><use href="#i-overview"/></svg><span>Overview Dashboard</span></button></li>
+              <li><button type="button" class="nav-item" data-view="analysis"><svg class="icon" aria-hidden="true"><use href="#i-health"/></svg><span>Credit Health Analysis</span></button></li>
+              <li><button type="button" class="nav-item" data-view="simulator"><svg class="icon" aria-hidden="true"><use href="#i-sim"/></svg><span>Payment Simulator</span></button></li>
+              <li><button type="button" class="nav-item" data-view="planner"><svg class="icon" aria-hidden="true"><use href="#i-cards"/></svg><span>Repayment Planner</span></button></li>
+              <li><button type="button" class="nav-item" data-view="roadmap"><svg class="icon" aria-hidden="true"><use href="#i-roadmap"/></svg><span>Improvement Roadmap</span></button></li>
+              <li><button type="button" class="nav-item" data-view="progress"><svg class="icon" aria-hidden="true"><use href="#i-progress"/></svg><span>Progress Tracker</span></button></li>
+              <li><button type="button" class="nav-item" data-view="education"><svg class="icon" aria-hidden="true"><use href="#i-learn"/></svg><span>Credit Education</span></button></li>
+              <li><button type="button" class="nav-item" data-view="settings"><svg class="icon" aria-hidden="true"><use href="#i-settings"/></svg><span>Settings</span></button></li>
+            </ul>
+          </nav>
+          <div class="drawer-actions">
+            <button type="button" class="btn btn-light-outline" data-action="edit-profile"><svg class="icon" aria-hidden="true"><use href="#i-edit"/></svg>Edit Financial Profile</button>
+            <button type="button" class="btn btn-light-ghost" data-action="reset-demo"><svg class="icon" aria-hidden="true"><use href="#i-reset"/></svg>Reset Demo</button>
+          </div>
+        </div>
+      </div>
+    </dialog>
+
+    <!-- Main Column -->
+    <div class="main-column">
+      <!-- Top Utility Bar -->
+      <header class="topbar">
+        <div class="topbar-left">
+          <button type="button" class="icon-btn mobile-menu-btn" id="drawer-open" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+            <svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg>
+          </button>
+          <div class="topbar-context">
+            <span class="context-eyebrow" id="mode-pill">Fictional Demo Profile</span>
+            <span class="context-profile" id="topbar-profile-name">Asha · Monthly Budget</span>
+          </div>
+        </div>
+
+        <div class="topbar-controls">
+          <div class="select-group">
+            <label for="profile-select" class="visually-hidden">Choose demo profile</label>
+            <select id="profile-select" class="select-control">
+              <option value="base">Monthly Budget (Asha)</option>
+              <option value="short">Tight Budget</option>
+              <option value="high">High Credit Utilisation</option>
+              <option value="late">Overdue Payment</option>
+              <option value="multi">Multiple Credit Cards</option>
+              <option value="none">No Credit Card</option>
+              <option value="healthy">Healthy Repayment Profile</option>
+              <option value="custom" disabled>Custom Profile</option>
+            </select>
+          </div>
+          <button type="button" class="btn btn-primary-sm" data-action="edit-profile">
+            <svg class="icon" aria-hidden="true"><use href="#i-edit"/></svg>
+            <span class="btn-label">Edit Profile</span>
+          </button>
+          <button type="button" class="btn btn-outline-sm hide-xs" data-action="reset-demo" title="Reset to Asha demo profile">
+            <svg class="icon" aria-hidden="true"><use href="#i-reset"/></svg>
+            <span class="btn-label">Reset Demo</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- Live region for discreet announcements (save, reset, filter, copy) -->
+      <div id="live-status" class="toast-region" role="status" aria-live="polite" aria-atomic="true"></div>
+
+      <main id="main-content" class="content-area">
+        <!-- 1. OVERVIEW DASHBOARD -->
+        <section id="view-overview" class="view">
+          <div class="view-header">
+            <div>
+              <p class="eyebrow">Overview Dashboard · Educational Planning Estimate</p>
+              <h1 id="overview-heading" tabindex="-1">Credit snapshot for Asha</h1>
+            </div>
+            <div class="header-actions">
+              <button type="button" class="btn btn-outline" data-action="try-demo">Try Demo Profiles</button>
+              <button type="button" class="btn btn-outline" data-action="clear-saved">Clear Saved Data</button>
+              <button type="button" class="btn btn-primary" data-view-jump="simulator">Open Payment Simulator</button>
+            </div>
+          </div>
+
+          <!-- Executive Summary Banner -->
+          <div class="hero-summary" id="overview-hero">
+            <div class="hero-copy">
+              <div class="hero-meta">
+                <span class="pill pill-mint" id="hero-status-pill">Needs attention</span>
+                <span class="hero-disclaimer">Fictional sample data · Not an official CIBIL score</span>
+              </div>
+              <h2 id="hero-headline">Paying ₹8,000 covers your full statement and lowers utilisation from 56% to 40%.</h2>
+              <p id="hero-subline">Based on transparent educational planning rules — verify all figures against your lender statements.</p>
+            </div>
+            <div class="hero-stat-pair">
+              <div class="hero-stat">
+                <span class="hero-stat-label">Current Utilisation</span>
+                <strong class="hero-stat-value" id="hero-util-now">56%</strong>
+              </div>
+              <div class="hero-arrow" aria-hidden="true">
+                <svg class="icon"><use href="#i-arrow-right"/></svg>
+              </div>
+              <div class="hero-stat">
+                <span class="hero-stat-label">After Plan</span>
+                <strong class="hero-stat-value hero-stat-accent" id="hero-util-after">40%</strong>
+              </div>
+            </div>
+          </div>
+
+          <!-- Alert strip when paused or income shortfall -->
+          <div id="overview-alert" class="alert-banner alert-urgent" hidden>
+            <svg class="icon" aria-hidden="true"><use href="#i-alert"/></svg>
+            <div id="overview-alert-text"></div>
+            <button type="button" class="btn btn-outline-sm" data-view-jump="analysis">Review Analysis</button>
+          </div>
+
+          <!-- Primary KPI Row -->
+          <div class="kpi-grid">
+            <article class="kpi-card">
+              <div class="kpi-top">
+                <span class="kpi-label">User-Reported Credit Score</span>
+                <span class="badge badge-neutral" id="kpi-score-badge">Optional</span>
+              </div>
+              <div class="kpi-value" id="kpi-score">Not entered</div>
+              <p class="kpi-foot" id="kpi-score-foot">Add your self-reported score in Edit Profile (never fetched or predicted).</p>
+            </article>
+
+            <article class="kpi-card">
+              <div class="kpi-top">
+                <span class="kpi-label">Current Credit Utilisation</span>
+                <span class="badge" id="kpi-util-badge">Needs attention</span>
+              </div>
+              <div class="kpi-value" id="kpi-util-now">56%</div>
+              <p class="kpi-foot" id="kpi-util-foot">₹28,000 of ₹50,000 combined limit</p>
+            </article>
+
+            <article class="kpi-card">
+              <div class="kpi-top">
+                <span class="kpi-label">Projected After Payment</span>
+                <span class="badge badge-success" id="kpi-proj-badge">−16 pp</span>
+              </div>
+              <div class="kpi-value" id="kpi-util-proj">40%</div>
+              <p class="kpi-foot" id="kpi-proj-foot">Planned payment of ₹8,000</p>
+            </article>
+
+            <article class="kpi-card">
+              <div class="kpi-top">
+                <span class="kpi-label">Available Repayment Budget</span>
+                <span class="badge badge-info" id="kpi-budget-badge">Monthly</span>
+              </div>
+              <div class="kpi-value" id="kpi-budget">₹12,000</div>
+              <p class="kpi-foot" id="kpi-budget-foot">₹4,000 EMI reserved · ₹8,000 for card</p>
+            </article>
+          </div>
+
+          <!-- Secondary Compact KPI Strip -->
+          <div class="mini-kpi-grid">
+            <div class="mini-kpi">
+              <span class="mini-label">Total Card Balance</span>
+              <strong id="mini-card-balance">₹28,000</strong>
+            </div>
+            <div class="mini-kpi">
+              <span class="mini-label">Monthly EMI Obligations</span>
+              <strong id="mini-emi">₹4,000</strong>
+            </div>
+            <div class="mini-kpi">
+              <span class="mini-label">Unpaid Statement Bill</span>
+              <strong id="mini-bill">₹8,000</strong>
+            </div>
+            <div class="mini-kpi">
+              <span class="mini-label">Roadmap Completion</span>
+              <strong id="mini-roadmap">0%</strong>
+            </div>
+          </div>
+
+          <!-- Charts Row 1 -->
+          <div class="grid-2">
+            <figure class="card chart-card">
+              <div class="card-head">
+                <div>
+                  <h2>Credit Utilisation Visualisation</h2>
+                  <p class="card-sub">Educational planning bands (not official CIBIL rules)</p>
+                </div>
+                <span class="badge badge-neutral">Sample / Estimate</span>
+              </div>
+              <div id="chart-utilisation" class="chart-body"></div>
+              <figcaption class="chart-caption" id="chart-utilisation-cap"></figcaption>
+            </figure>
+
+            <figure class="card chart-card">
+              <div class="card-head">
+                <div>
+                  <h2>Before vs After Payment</h2>
+                  <p class="card-sub">Immediate balance and statement impact</p>
+                </div>
+                <button type="button" class="text-link" data-view-jump="simulator">Simulate</button>
+              </div>
+              <div id="chart-before-after" class="chart-body"></div>
+              <figcaption class="chart-caption" id="chart-before-after-cap"></figcaption>
+            </figure>
+          </div>
+
+          <!-- Charts Row 2 -->
+          <div class="grid-2">
+            <figure class="card chart-card">
+              <div class="card-head">
+                <div>
+                  <h2>Monthly Budget Allocation</h2>
+                  <p class="card-sub" id="budget-chart-sub">Income after essentials, savings, EMI and card payment</p>
+                </div>
+                <button type="button" class="text-link" data-action="edit-profile">Adjust</button>
+              </div>
+              <div id="chart-budget" class="chart-body"></div>
+              <figcaption class="chart-caption" id="chart-budget-cap"></figcaption>
+            </figure>
+
+            <figure class="card chart-card">
+              <div class="card-head">
+                <div>
+                  <h2>Debt Distribution Across Accounts</h2>
+                  <p class="card-sub">Revolving card balances vs loan balances</p>
+                </div>
+                <button type="button" class="text-link" data-view-jump="planner">View Planner</button>
+              </div>
+              <div id="chart-debt" class="chart-body"></div>
+              <figcaption class="chart-caption" id="chart-debt-cap"></figcaption>
+            </figure>
+          </div>
+
+          <!-- Priority Actions + Upcoming Dues -->
+          <div class="grid-2">
+            <div class="card">
+              <div class="card-head">
+                <div>
+                  <h2>Priority Actions</h2>
+                  <p class="card-sub">Top checks ranked by explainable planning rules</p>
+                </div>
+                <button type="button" class="text-link" data-view-jump="analysis">See all checks</button>
+              </div>
+              <ul id="overview-priority-list" class="priority-list"></ul>
+            </div>
+
+            <div class="card">
+              <div class="card-head">
+                <div>
+                  <h2>Upcoming Payment Dates</h2>
+                  <p class="card-sub">Ordered chronologically from today</p>
+                </div>
+                <button type="button" class="btn btn-outline-sm" data-action="export-ics">
+                  <svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg>
+                  Add to Calendar
+                </button>
+              </div>
+              <ul id="overview-dues-list" class="dues-list"></ul>
+            </div>
+          </div>
+
+          <!-- Historical Progress Preview (Honest empty state unless user saved snapshots) -->
+          <div class="card">
+            <div class="card-head">
+              <div>
+                <h2>User-Entered Progress History</h2>
+                <p class="card-sub">Only real snapshots you save appear here — never fabricated history</p>
+              </div>
+              <button type="button" class="btn btn-outline-sm" data-view-jump="progress">Open Progress Tracker</button>
+            </div>
+            <div id="overview-history-body"></div>
+          </div>
+        </section>
+
+        <!-- 2. CREDIT HEALTH ANALYSIS -->
+        <section id="view-analysis" class="view" hidden>
+          <div class="view-header">
+            <div>
+              <p class="eyebrow">Explainable Rule-Based Engine</p>
+              <h1 tabindex="-1">Credit Health Analysis</h1>
+            </div>
+            <div class="header-actions">
+              <button type="button" class="btn btn-outline" data-action="edit-profile">Update Profile</button>
+              <button type="button" class="btn btn-primary" data-view-jump="roadmap">View 90-Day Roadmap</button>
+            </div>
+          </div>
+
+          <div class="disclaimer-box">
+            <svg class="icon" aria-hidden="true"><use href="#i-info"/></svg>
+            <p><strong>Educational rules only:</strong> Priority levels and thresholds below (such as 30% / 50% utilisation or 2+ enquiries in 90 days) are transparent planning guidelines — not proprietary TransUnion CIBIL scoring weights or score predictions.</p>
+          </div>
+
+          <div class="summary-chips" id="analysis-counts"></div>
+
+          <div class="filter-bar" role="group" aria-label="Filter analysis findings">
+            <button type="button" class="filter-chip" data-analysis-filter="all" aria-pressed="true">All</button>
+            <button type="button" class="filter-chip" data-analysis-filter="urgent" aria-pressed="false">Urgent</button>
+            <button type="button" class="filter-chip" data-analysis-filter="attention" aria-pressed="false">Needs attention</button>
+            <button type="button" class="filter-chip" data-analysis-filter="on_track" aria-pressed="false">On track</button>
+            <button type="button" class="filter-chip" data-analysis-filter="informational" aria-pressed="false">Informational</button>
+          </div>
+
+          <div id="analysis-findings" class="findings-grid"></div>
+        </section>
+
+        <!-- 3. INTERACTIVE WHAT-IF PAYMENT SIMULATOR -->
+        <section id="view-simulator" class="view" hidden>
+          <div class="view-header">
+            <div>
+              <p class="eyebrow">Interactive What-If Modelling</p>
+              <h1 tabindex="-1">Payment Simulator</h1>
+            </div>
+            <div class="header-actions">
+              <button type="button" class="btn btn-outline" data-action="edit-profile">Edit Balances &amp; Budget</button>
+              <button type="button" class="btn btn-primary" data-view-jump="planner">Multi-Card Planner</button>
+            </div>
+          </div>
+
+          <div id="sim-paused-banner" class="alert-banner alert-urgent" hidden></div>
+          <div id="sim-empty-banner" class="empty-state card" hidden></div>
+
+          <div id="sim-active-grid" class="grid-sim">
+            <div class="card sim-controls-card">
+              <div class="card-head">
+                <div>
+                  <h2>Choose Your Proposed Card Payment</h2>
+                  <p class="card-sub">Changes update every balance, ratio, and warning instantly</p>
+                </div>
+                <span class="badge badge-info" id="sim-mode-badge">Live Estimate</span>
+              </div>
+
+              <div class="sim-input-row">
+                <label for="sim-payment-num" class="field-label">Proposed Card Payment (₹)</label>
+                <div class="currency-input">
+                  <span aria-hidden="true">₹</span>
+                  <input id="sim-payment-num" type="number" inputmode="numeric" min="0" step="1">
+                </div>
+              </div>
+
+              <div class="slider-block">
+                <label for="sim-payment-range" class="visually-hidden">Slide to adjust proposed card payment</label>
+                <input id="sim-payment-range" class="styled-range" type="range" min="0" max="8000" step="1" value="8000">
+                <div class="range-scale">
+                  <span id="sim-range-min">₹1,000 min</span>
+                  <span id="sim-range-max">₹8,000 max</span>
+                </div>
+              </div>
+
+              <div class="preset-row" role="group" aria-label="Quick payment presets">
+                <button type="button" class="preset-btn" data-preset="min">Minimum Due</button>
+                <button type="button" class="preset-btn" data-preset="half">50% Affordable</button>
+                <button type="button" class="preset-btn" data-preset="statement">Full Statement</button>
+                <button type="button" class="preset-btn" data-preset="max">Max Affordable</button>
+              </div>
+
+              <div id="sim-feedback" class="inline-callout" role="status" aria-live="polite"></div>
+
+              <div class="formula-box">
+                <h3>Budget Constraint Summary</h3>
+                <dl class="formula-list" id="sim-budget-dl"></dl>
+              </div>
+            </div>
+
+            <div class="card sim-results-card dark-panel">
+              <div class="card-head">
+                <div>
+                  <h2>Instant Simulation Output</h2>
+                  <p class="dark-sub" id="sim-equation-sub">₹20,000 ÷ ₹50,000 = 40% utilisation</p>
+                </div>
+                <span class="pill pill-mint" id="sim-reduction-pill">−16 pp</span>
+              </div>
+
+              <div class="sim-compare">
+                <div>
+                  <span class="dark-label">Current Utilisation</span>
+                  <strong class="sim-big" id="sim-util-now">56%</strong>
+                </div>
+                <div class="sim-compare-arrow" aria-hidden="true">
+                  <svg class="icon"><use href="#i-arrow-right"/></svg>
+                </div>
+                <div>
+                  <span class="dark-label">Projected Utilisation</span>
+                  <strong class="sim-big accent" id="sim-util-proj">40%</strong>
+                </div>
+              </div>
+
+              <div id="sim-bar-visual" class="sim-bar-wrap"></div>
+
+              <div class="sim-metrics-grid" id="sim-metrics"></div>
+            </div>
+          </div>
+
+          <!-- Custom Target Utilisation Calculator -->
+          <div class="card" id="target-calc-card">
+            <div class="card-head">
+              <div>
+                <h2>Custom Target Utilisation Calculator</h2>
+                <p class="card-sub">Explore what payment is required to reach your chosen target — this target is a personal preference, not an official CIBIL rule.</p>
+              </div>
+              <span class="badge badge-neutral">User Preference</span>
+            </div>
+
+            <div class="target-grid">
+              <div class="target-controls">
+                <div class="sim-input-row">
+                  <label for="target-pct-num" class="field-label">Desired Target Utilisation (%)</label>
+                  <div class="currency-input pct-input">
+                    <input id="target-pct-num" type="number" inputmode="numeric" min="0" max="100" step="1" value="30">
+                    <span aria-hidden="true">%</span>
+                  </div>
+                </div>
+                <label for="target-pct-range" class="visually-hidden">Slide to select target utilisation percentage</label>
+                <input id="target-pct-range" class="styled-range" type="range" min="0" max="100" step="1" value="30">
+                <div class="preset-row" role="group" aria-label="Target utilisation presets">
+                  <button type="button" class="preset-btn" data-target="10">10%</button>
+                  <button type="button" class="preset-btn" data-target="20">20%</button>
+                  <button type="button" class="preset-btn" data-target="30">30%</button>
+                  <button type="button" class="preset-btn" data-target="50">50%</button>
+                </div>
+                <button type="button" class="btn btn-outline" id="apply-target-btn">Apply Affordable Payment to Simulator</button>
+              </div>
+
+              <div class="target-output" id="target-output"></div>
+            </div>
+          </div>
+
+          <!-- Transparent Formula Reference -->
+          <div class="card">
+            <h2>Formulas &amp; Assumptions Used</h2>
+            <div class="formula-cards">
+              <div class="formula-item"><code>Current Utilisation = (Balance ÷ Limit) × 100</code><p>Shows exact ratio above 100% when over limit; marked N/A when limit is ₹0.</p></div>
+              <div class="formula-item"><code>Available Budget = Income − Essentials − Emergency Savings</code><p>Funds reserved before planning EMIs or credit card repayments.</p></div>
+              <div class="formula-item"><code>Affordable Card Payment = min(Balance, Budget − Total EMIs)</code><p>Ensures repayments never exceed your cash budget or actual balance.</p></div>
+              <div class="formula-item"><code>Remaining Statement = max(0, Statement Bill − Payment)</code><p>Minimum due is already inside the statement amount and is never double-counted.</p></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 4. MULTIPLE CREDIT CARD REPAYMENT PLANNER -->
+        <section id="view-planner" class="view" hidden>
+          <div class="view-header">
+            <div>
+              <p class="eyebrow">Multi-Account Allocation</p>
+              <h1 tabindex="-1">Repayment Planner</h1>
+            </div>
+            <div class="header-actions">
+              <button type="button" class="btn btn-outline" data-action="load-multi">Try Multi-Card Demo</button>
+              <button type="button" class="btn btn-primary" data-action="edit-cards">Add / Edit Cards &amp; Loans</button>
+            </div>
+          </div>
+
+          <div id="planner-alert" class="alert-banner alert-urgent" hidden></div>
+
+          <div class="kpi-grid" id="planner-kpis"></div>
+
+          <!-- Strategy Selector -->
+          <div class="card" id="planner-strategy-card">
+            <div class="card-head">
+              <div>
+                <h2>Choose Educational Repayment Strategy</h2>
+                <p class="card-sub">Required EMIs and card minimums are always covered first. Neither strategy is universally optimal.</p>
+              </div>
+              <span class="badge badge-neutral">Educational Comparison</span>
+            </div>
+
+            <fieldset class="strategy-fieldset">
+              <legend class="visually-hidden">Repayment strategy for eligible balances</legend>
+              <div class="strategy-grid">
+                <label class="strategy-option">
+                  <input type="radio" name="repay-strategy" value="avalanche" checked>
+                  <span class="strategy-body">
+                    <span class="strategy-head"><strong>Debt Avalanche</strong><span class="badge badge-info">APR-First</span></span>
+                    <span class="strategy-desc">Directs extra affordable funds to the highest annual interest rate (APR) card after covering minimums.</span>
+                    <span class="strategy-pros" id="avalanche-meta"></span>
+                  </span>
+                </label>
+
+                <label class="strategy-option">
+                  <input type="radio" name="repay-strategy" value="snowball">
+                  <span class="strategy-body">
+                    <span class="strategy-head"><strong>Debt Snowball</strong><span class="badge badge-neutral">Balance-First</span></span>
+                    <span class="strategy-desc">Directs extra affordable funds to the smallest remaining balance after covering minimums.</span>
+                    <span class="strategy-pros" id="snowball-meta"></span>
+                  </span>
+                </label>
+              </div>
+            </fieldset>
+
+            <div class="planner-pool-control" id="planner-pool-wrap">
+              <div class="sim-input-row">
+                <label for="planner-pool-range" class="field-label">Total Card Payment Pool to Allocate</label>
+                <strong id="planner-pool-label" class="accent-text">₹8,000</strong>
+              </div>
+              <input id="planner-pool-range" class="styled-range" type="range" min="0" max="8000" step="1" value="8000">
+              <div class="range-scale">
+                <span id="planner-pool-min">₹1,000 minimum</span>
+                <span id="planner-pool-max">₹8,000 available</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Responsive Allocation Table -->
+          <div class="card">
+            <div class="card-head">
+              <div>
+                <h2>Repayment Allocation Table</h2>
+                <p class="card-sub">Guaranteed never to exceed available budget or individual card balances</p>
+              </div>
+              <span class="badge badge-success" id="budget-conserved-badge">Budget Conserved</span>
+            </div>
+            <div id="planner-table-wrap"></div>
+          </div>
+
+          <!-- Strategy Advantages & Limitations + Upcoming Order -->
+          <div class="grid-2">
+            <div class="card">
+              <h2>Advantages &amp; Limitations</h2>
+              <div id="strategy-tradeoffs"></div>
+            </div>
+
+            <div class="card">
+              <div class="card-head">
+                <div>
+                  <h2>Upcoming Payment Order</h2>
+                  <p class="card-sub">All loans and cards sorted by due date</p>
+                </div>
+                <button type="button" class="btn btn-outline-sm" data-action="export-ics">
+                  <svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg>
+                  Export ICS
+                </button>
+              </div>
+              <ul id="planner-dues-list" class="dues-list"></ul>
+            </div>
+          </div>
+        </section>
+
+        <!-- 5. PERSONALISED 90-DAY IMPROVEMENT ROADMAP -->
+        <section id="view-roadmap" class="view" hidden>
+          <div class="view-header">
+            <div>
+              <p class="eyebrow">Actionable Habit Plan</p>
+              <h1 tabindex="-1">90-Day Improvement Roadmap</h1>
+            </div>
+            <div class="header-actions">
+              <button type="button" class="btn btn-outline" data-action="export-plan">
+                <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>
+                Export Plan (.txt)
+              </button>
+              <button type="button" class="btn btn-primary" data-action="export-ics">
+                <svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg>
+                Add to Calendar (.ics)
+              </button>
+            </div>
+          </div>
+
+          <div class="disclaimer-box">
+            <svg class="icon" aria-hidden="true"><use href="#i-info"/></svg>
+            <p>This roadmap organises responsible financial habits across Today, 7, 30, 60, and 90 days. It <strong>never promises a specific credit score increase</strong> within 90 days. Ticks are personal reminders — not verified bank transactions.</p>
+          </div>
+
+          <div class="card roadmap-progress-card">
+            <div class="roadmap-prog-head">
+              <div>
+                <h2 id="roadmap-prog-title">0 of 12 actions completed</h2>
+                <p class="card-sub" id="roadmap-save-hint">Session only — opt in under Settings to persist ticks locally.</p>
+              </div>
+              <strong class="roadmap-pct" id="roadmap-prog-pct">0%</strong>
+            </div>
+            <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="roadmap-progressbar" aria-label="Roadmap completion progress">
+              <div class="progress-fill" id="roadmap-progress-fill"></div>
+            </div>
+            <div class="filter-bar" role="group" aria-label="Filter roadmap items">
+              <button type="button" class="filter-chip" data-roadmap-filter="all" aria-pressed="true">All Actions</button>
+              <button type="button" class="filter-chip" data-roadmap-filter="pending" aria-pressed="false">Pending</button>
+              <button type="button" class="filter-chip" data-roadmap-filter="done" aria-pressed="false">Completed</button>
+              <button type="button" class="filter-chip" data-roadmap-filter="urgent" aria-pressed="false">Urgent</button>
+              <button type="button" class="preset-btn push-end" id="roadmap-reset-ticks">Reset Ticks</button>
+            </div>
+          </div>
+
+          <div id="roadmap-phases" class="roadmap-phases"></div>
+        </section>
+
+        <!-- 6. PROGRESS TRACKER -->
+        <section id="view-progress" class="view" hidden>
+          <div class="view-header">
+            <div>
+              <p class="eyebrow">Real Check-Ins Only</p>
+              <h1 tabindex="-1">Progress Tracker</h1>
+            </div>
+            <div class="header-actions">
+              <button type="button" class="btn btn-outline" id="export-progress-csv">
+                <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>
+                Export CSV
+              </button>
+              <button type="button" class="btn btn-outline" id="clear-history-btn">
+                <svg class="icon" aria-hidden="true"><use href="#i-trash"/></svg>
+                Clear History
+              </button>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-head">
+              <div>
+                <h2>Log a Real Monthly Check-In</h2>
+                <p class="card-sub">Capture today's profile figures as a baseline snapshot. CreditSteps never fabricates past months.</p>
+              </div>
+              <span class="badge" id="tracker-storage-badge">In-Memory</span>
+            </div>
+
+            <form id="snapshot-form" class="snapshot-form" aria-label="Save progress snapshot">
+              <div class="form-row-3">
+                <div class="field-group">
+                  <label for="snap-date" class="field-label">Snapshot Date</label>
+                  <input id="snap-date" name="date" type="date" required class="input-control">
+                </div>
+                <div class="field-group">
+                  <label for="snap-score" class="field-label">User-Reported Score (Optional, 300–900)</label>
+                  <input id="snap-score" name="creditScore" type="number" inputmode="numeric" min="300" max="900" step="1" placeholder="Leave blank if unchecked" class="input-control">
+                </div>
+                <div class="field-group">
+                  <label for="snap-note" class="field-label">Personal Note (Optional)</label>
+                  <input id="snap-note" name="note" type="text" maxlength="80" placeholder="e.g. Cleared statement before due date" class="input-control">
+                </div>
+              </div>
+              <div class="snapshot-form-foot">
+                <label class="checkbox-inline">
+                  <input type="checkbox" id="snap-opt-in">
+                  <span>Remember snapshots in this browser (localStorage opt-in)</span>
+                </label>
+                <button type="submit" class="btn btn-primary">Save Today's Snapshot</button>
+              </div>
+              <p id="snapshot-error" class="field-error" role="alert"></p>
+            </form>
+          </div>
+
+          <div id="tracker-deltas" class="kpi-grid" hidden></div>
+
+          <div id="tracker-charts" class="grid-2" hidden>
+            <figure class="card chart-card">
+              <div class="card-head"><div><h2>Utilisation Trend</h2><p class="card-sub">Based strictly on your logged check-ins</p></div></div>
+              <div id="chart-history-util" class="chart-body"></div>
+            </figure>
+            <figure class="card chart-card">
+              <div class="card-head"><div><h2>Card Balance Trend</h2><p class="card-sub">Total outstanding balance (₹) over check-ins</p></div></div>
+              <div id="chart-history-bal" class="chart-body"></div>
+            </figure>
+          </div>
+
+          <div class="card">
+            <div class="card-head">
+              <div>
+                <h2>Saved Check-In History</h2>
+                <p class="card-sub">Review or remove individual entries at any time</p>
+              </div>
+            </div>
+            <div id="tracker-table-wrap"></div>
+          </div>
+        </section>
+
+        <!-- 7. CREDIT EDUCATION & RULE-BASED ASSISTANT -->
+        <section id="view-education" class="view" hidden>
+          <div class="view-header">
+            <div>
+              <p class="eyebrow">Guidance &amp; Official Resources</p>
+              <h1 tabindex="-1">Credit Education</h1>
+            </div>
+            <div class="lang-toggle" role="group" aria-label="Assistant language">
+              <button type="button" class="lang-btn" data-lang="en" aria-pressed="true">English</button>
+              <button type="button" class="lang-btn" data-lang="hi" aria-pressed="false">Hinglish</button>
+            </div>
+          </div>
+
+          <div class="grid-edu">
+            <!-- Rule-Based Financial Assistant -->
+            <div class="card assistant-card">
+              <div class="card-head">
+                <div class="assistant-title">
+                  <span class="assistant-icon" aria-hidden="true"><svg class="icon"><use href="#i-spark"/></svg></span>
+                  <div>
+                    <h2>Rule-Based Credit Assistant</h2>
+                    <p class="card-sub">Uses your verified live numbers &amp; curated rules — no external AI model, no API keys</p>
+                  </div>
+                </div>
+                <span class="badge badge-info">Rule-Based · Offline</span>
+              </div>
+
+              <div class="quick-prompts" id="assistant-prompts" role="group" aria-label="Common credit questions"></div>
+
+              <div class="chat-log" id="assistant-log" aria-live="polite" aria-label="Assistant conversation"></div>
+
+              <form id="assistant-form" class="chat-input-bar">
+                <label for="assistant-input" class="visually-hidden">Ask a credit education question</label>
+                <input id="assistant-input" type="text" maxlength="200" placeholder="Ask about utilisation, minimum due, hard enquiry, or budget..." autocomplete="off">
+                <button type="submit" class="btn btn-primary" aria-label="Ask assistant">
+                  <svg class="icon" aria-hidden="true"><use href="#i-send"/></svg>
+                  <span>Ask</span>
+                </button>
+              </form>
+            </div>
+
+            <!-- Official Links & Core Guide -->
+            <div class="edu-side">
+              <div class="card dark-panel">
+                <h2>Official Educational Links</h2>
+                <p class="dark-sub">External sites open only when you click them. CreditSteps never sends your data to third parties.</p>
+                <ul class="official-links">
+                  <li>
+                    <a href="https://www.cibil.com/faq-brochure" target="_blank" rel="noopener noreferrer">
+                      <span><strong>TransUnion CIBIL — Score Factors FAQ</strong><small>Official overview of credit score concepts</small></span>
+                      <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.cibil.com/freecibilscore" target="_blank" rel="noopener noreferrer">
+                      <span><strong>Free Annual CIBIL Credit Report</strong><small>Soft enquiry — does not impact your score</small></span>
+                      <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.cibil.com/contact-us-faq" target="_blank" rel="noopener noreferrer">
+                      <span><strong>CIBIL Dispute Instructions</strong><small>How to report inaccurate credit records</small></span>
+                      <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.sbicard.com/en/most-important-terms-and-conditions.page" target="_blank" rel="noopener noreferrer">
+                      <span><strong>Sample Issuer Terms (MITC)</strong><small>How finance charges work on partial payments</small></span>
+                      <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg>
+                    </a>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="card">
+                <h2>Core Credit Concepts</h2>
+                <div class="accordion-list" id="edu-accordion"></div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 8. SETTINGS -->
+        <section id="view-settings" class="view" hidden>
+          <div class="view-header">
+            <div>
+              <p class="eyebrow">Privacy, Storage &amp; API Diagnostics</p>
+              <h1 tabindex="-1">Settings</h1>
+            </div>
+          </div>
+
+          <div class="grid-2">
+            <div class="card">
+              <div class="card-head">
+                <div>
+                  <h2>Privacy &amp; Local Storage Consent</h2>
+                  <p class="card-sub">Explicit opt-in before storing anything in your browser</p>
+                </div>
+                <span class="badge" id="settings-storage-badge">In-Memory Only</span>
+              </div>
+
+              <label class="toggle-card">
+                <input type="checkbox" id="storage-opt-in">
+                <span>
+                  <strong>Allow saving financial profile &amp; progress in browser localStorage</strong>
+                  <small>When off (default), all entries stay strictly in page memory and clear when you reload. Nothing is ever uploaded to a server.</small>
+                </span>
+              </label>
+
+              <div class="privacy-boundaries">
+                <h3>What CreditSteps Never Collects</h3>
+                <ul class="bullet-list">
+                  <li>PAN, Aadhaar, or government ID numbers</li>
+                  <li>Bank account numbers or full credit card numbers</li>
+                  <li>Passwords, netbanking logins, PINs, or OTPs</li>
+                  <li>Live credit bureau pulls or third-party tracking cookies</li>
+                </ul>
+              </div>
+
+              <p class="muted-note" id="storage-summary-text">Stored locally: 0 bytes (in-memory session active).</p>
+            </div>
+
+            <div class="card">
+              <h2>Data Controls &amp; Exports</h2>
+              <p class="card-sub">Manage your active session or permanently delete locally saved entries.</p>
+
+              <div class="settings-action-list">
+                <div class="settings-action-row">
+                  <div><strong>Reset Demo Profile</strong><small>Restores Asha's default fictional sample data.</small></div>
+                  <button type="button" class="btn btn-outline-sm" data-action="reset-demo">Reset Demo</button>
+                </div>
+                <div class="settings-action-row">
+                  <div><strong>Export Full Data Backup</strong><small>Downloads your profile, roadmap ticks, and snapshots as JSON. Keep private.</small></div>
+                  <button type="button" class="btn btn-outline-sm" id="export-json-btn">Export JSON</button>
+                </div>
+                <div class="settings-action-row danger-row">
+                  <div><strong>Clear All Saved Data</strong><small>Deletes all CreditSteps browser storage keys and resets history.</small></div>
+                  <button type="button" class="btn btn-danger-sm" data-action="clear-saved">Clear Saved Data</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Local Node.js API Integration -->
+          <div class="card">
+            <div class="card-head">
+              <div>
+                <h2>Backend Mode &amp; API Parity</h2>
+                <p class="card-sub" id="api-status-detail">Running standalone in the browser (GitHub Pages compatible). Run <code>node server.js</code> locally to verify against REST APIs.</p>
+              </div>
+              <span class="badge badge-info" id="api-status-badge">Standalone Browser Mode</span>
+            </div>
+
+            <div class="api-actions">
+              <button type="button" class="btn btn-primary" id="api-verify-btn" hidden>Verify Calculation Against Local API</button>
+              <p id="api-verify-result" class="api-result" role="status" aria-live="polite"></p>
+            </div>
+
+            <div tabindex="0" role="region" aria-labelledby="runtime-matrix-cap" class="table-wrapper">
+              <table class="data-table">
+                <caption id="runtime-matrix-cap">Feature execution mode: Browser (GitHub Pages) vs Local Node.js API</caption>
+                <thead>
+                  <tr>
+                    <th scope="col">Capability</th>
+                    <th scope="col">Browser (GitHub Pages)</th>
+                    <th scope="col">Local Node.js API</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><th scope="row">Financial Calculations &amp; Simulator</th><td>Yes — runs <code>docs/engine.js</code></td><td>Yes — <code>POST /api/plan</code> &amp; <code>/api/simulate</code></td></tr>
+                  <tr><th scope="row">Explainable Health Analysis</th><td>Yes — instant client-side</td><td>Yes — <code>POST /api/analyse</code></td></tr>
+                  <tr><th scope="row">Multi-Card Planner &amp; Roadmap</th><td>Yes — Avalanche &amp; Snowball</td><td>Yes — <code>POST /api/roadmap</code></td></tr>
+                  <tr><th scope="row">Sample Demo Profiles</th><td>Yes — embedded synthetic presets</td><td>Yes — <code>GET /api/sample</code> &amp; <code>/api/profiles</code></td></tr>
+                  <tr><th scope="row">Health Check &amp; Parity Audit</th><td>Not required offline</td><td>Yes — <code>GET /api/health</code></td></tr>
+                  <tr><th scope="row">Saved Progress &amp; Exports</th><td>Optional <code>localStorage</code>, TXT/CSV/JSON/ICS</td><td>No database (in-memory only)</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="card">
+            <h2>About CreditSteps</h2>
+            <p class="card-sub">Built as a recruitment assignment for SURE Financial (Full Stack Developer Internship) to help Indian users understand credit behaviour, budget honestly, and build responsible repayment habits.</p>
+            <dl class="about-grid">
+              <div><dt>Author</dt><dd>Prathamesh Tukaram Chaudhari</dd></div>
+              <div><dt>Programme</dt><dd>B.Tech Information Technology, Batch 2027</dd></div>
+              <div><dt>Institution</dt><dd>NMIMS MPSTME, Shirpur</dd></div>
+              <div><dt>Limitations</dt><dd>Educational prototype only. No official CIBIL score calculation, bureau sync, payments, or guaranteed score outcomes.</dd></div>
+            </dl>
+          </div>
+        </section>
+
+        <footer class="app-footer">
+          <span>CreditSteps · Educational Fintech Prototype · Synthetic Sample Data Only</span>
+          <span>Prathamesh Tukaram Chaudhari · B.Tech IT, NMIMS MPSTME Shirpur</span>
+        </footer>
+      </main>
+    </div>
+  </div>
+
+  <!-- EDIT FINANCIAL PROFILE MODAL (Native Dialog) -->
+  <dialog id="profile-dialog" class="modal" closedby="any" aria-labelledby="profile-dialog-title">
+    <form id="profile-form" novalidate>
+      <div class="modal-head">
+        <div>
+          <h2 id="profile-dialog-title">Edit Financial Profile</h2>
+          <p class="card-sub">Whole Indian rupees (₹). Never enter PAN, Aadhaar, OTPs, account numbers, or full card numbers.</p>
+        </div>
+        <button type="button" class="icon-btn" id="profile-dialog-close" aria-label="Close edit profile dialog">
+          <svg class="icon" aria-hidden="true"><use href="#i-close"/></svg>
+        </button>
+      </div>
+
+      <div class="modal-tabs" role="tablist" aria-label="Profile sections">
+        <button type="button" role="tab" class="modal-tab" id="tab-btn-budget" data-modal-tab="budget" aria-selected="true" aria-controls="modal-panel-budget">Budget &amp; Status</button>
+        <button type="button" role="tab" class="modal-tab" id="tab-btn-cards" data-modal-tab="cards" aria-selected="false" aria-controls="modal-panel-cards">Credit Cards (<span id="modal-card-count">1</span>)</button>
+        <button type="button" role="tab" class="modal-tab" id="tab-btn-loans" data-modal-tab="loans" aria-selected="false" aria-controls="modal-panel-loans">Loans (<span id="modal-loan-count">1</span>)</button>
+      </div>
+
+      <div class="modal-body">
+        <!-- Tab 1: Budget & Status -->
+        <div id="modal-panel-budget" role="tabpanel" aria-labelledby="tab-btn-budget" class="modal-panel">
+          <div class="form-grid-2">
+            <div class="field-group">
+              <label for="f-name" class="field-label">Profile Nickname</label>
+              <input id="f-name" name="name" type="text" maxlength="40" class="input-control" placeholder="e.g. Asha" autofocus>
+            </div>
+            <div class="field-group">
+              <label for="f-score" class="field-label">Current Credit Score (Optional, 300–900)</label>
+              <input id="f-score" name="creditScore" type="number" inputmode="numeric" min="300" max="900" step="1" class="input-control" placeholder="User-reported only">
+            </div>
+            <div class="field-group">
+              <label for="f-income" class="field-label">Monthly Income (₹)</label>
+              <input id="f-income" name="income" type="number" inputmode="numeric" min="0" max="100000000" step="1" class="input-control">
+            </div>
+            <div class="field-group">
+              <label for="f-essentials" class="field-label">Essential Monthly Expenses (₹)</label>
+              <input id="f-essentials" name="essentialExpenses" type="number" inputmode="numeric" min="0" max="100000000" step="1" class="input-control">
+            </div>
+            <div class="field-group">
+              <label for="f-savings" class="field-label">Emergency Savings Allocation (₹)</label>
+              <input id="f-savings" name="emergencySavings" type="number" inputmode="numeric" min="0" max="100000000" step="1" class="input-control">
+            </div>
+            <div class="field-group">
+              <label for="f-budget" class="field-label">Available Repayment Budget (₹)</label>
+              <input id="f-budget" name="budget" type="number" inputmode="numeric" min="0" max="100000000" step="1" class="input-control">
+            </div>
+          </div>
+
+          <label class="checkbox-inline modal-check">
+            <input type="checkbox" id="f-derive-budget" name="deriveBudget" checked>
+            <span>Auto-calculate budget as Income − Essential Expenses − Emergency Savings</span>
+          </label>
+
+          <div class="form-grid-2">
+            <div class="field-group">
+              <label for="f-missed" class="field-label">Previous Missed Payments (0–60)</label>
+              <input id="f-missed" name="missedPayments" type="number" inputmode="numeric" min="0" max="60" step="1" class="input-control">
+            </div>
+            <div class="field-group">
+              <label for="f-enquiries" class="field-label">Recent Credit Applications (last 90 days)</label>
+              <input id="f-enquiries" name="enquiries" type="number" inputmode="numeric" min="0" max="99" step="1" class="input-control">
+            </div>
+          </div>
+
+          <div class="modal-flags">
+            <label class="checkbox-inline">
+              <input type="checkbox" id="f-overdue" name="overdue">
+              <span>A payment is currently overdue</span>
+            </label>
+            <label class="checkbox-inline">
+              <input type="checkbox" id="f-error" name="error">
+              <span>I spotted a possible credit report error</span>
+            </label>
+          </div>
+        </div>
+
+        <!-- Tab 2: Credit Cards -->
+        <div id="modal-panel-cards" role="tabpanel" aria-labelledby="tab-btn-cards" class="modal-panel" hidden>
+          <div class="panel-toolbar">
+            <p class="card-sub">Statement amount is part of the outstanding balance. Minimum due is part of the statement.</p>
+            <button type="button" class="btn btn-outline-sm" id="add-card-btn">
+              <svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg>Add Card
+            </button>
+          </div>
+          <div id="modal-cards-list" class="account-editor-list"></div>
+        </div>
+
+        <!-- Tab 3: Loans -->
+        <div id="modal-panel-loans" role="tabpanel" aria-labelledby="tab-btn-loans" class="modal-panel" hidden>
+          <div class="panel-toolbar">
+            <p class="card-sub">EMIs are reserved from your monthly budget before optional card repayments.</p>
+            <button type="button" class="btn btn-outline-sm" id="add-loan-btn">
+              <svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg>Add Loan
+            </button>
+          </div>
+          <div id="modal-loans-list" class="account-editor-list"></div>
+        </div>
+      </div>
+
+      <div id="profile-form-error" class="form-alert" role="alert" hidden></div>
+
+      <div class="modal-foot">
+        <button type="button" class="btn btn-outline" id="profile-dialog-cancel">Cancel</button>
+        <button type="submit" class="btn btn-primary">Save &amp; Update Plan</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- TRY DEMO QUICK PICKER MODAL -->
+  <dialog id="demo-dialog" class="modal modal-compact" closedby="any" aria-labelledby="demo-dialog-title">
+    <div class="modal-head">
+      <div>
+        <h2 id="demo-dialog-title">Explore Fictional Demo Profiles</h2>
+        <p class="card-sub">Switch instantly to see how calculations, warnings, and strategies adapt.</p>
+      </div>
+      <button type="button" class="icon-btn" id="demo-dialog-close" aria-label="Close demo profiles dialog">
+        <svg class="icon" aria-hidden="true"><use href="#i-close"/></svg>
+      </button>
+    </div>
+    <div id="demo-cards-grid" class="demo-grid"></div>
+  </dialog>
+
+  <!-- CONFIRM CLEAR DATA MODAL -->
+  <dialog id="confirm-dialog" class="modal modal-xs" closedby="closerequest" aria-labelledby="confirm-dialog-title">
+    <h2 id="confirm-dialog-title">Clear all saved data?</h2>
+    <p class="card-sub">This removes your saved CreditSteps profile, roadmap checkmarks, and progress snapshots from this browser, and restores the default Asha demo.</p>
+    <form method="dialog" class="modal-foot">
+      <button type="submit" value="cancel" class="btn btn-outline" autofocus>Keep Data</button>
+      <button type="submit" value="confirm" class="btn btn-danger">Clear Saved Data</button>
+    </form>
+  </dialog>
+
+  <!-- Shared Tooltip for Interactive SVG Charts -->
+  <div id="chart-tooltip" class="chart-tooltip" role="tooltip" hidden></div>
+
+  <script src="./engine.js"></script>
+  <script src="./js/storage.js"></script>
+  <script src="./js/charts.js"></script>
+  <script src="./js/assistant.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+</html>

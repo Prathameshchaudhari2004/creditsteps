@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" fill="none" role="img" aria-label="CreditSteps logo">
+  <rect width="40" height="40" rx="11" fill="#087F5B"/>
+  <path d="M9 28h7v-7h8v-7h7" stroke="#DDF7E9" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="11.5" cy="11.5" r="2.75" fill="#FCD34D"/>
+</svg>

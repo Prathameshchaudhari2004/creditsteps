@@ -1,0 +1,28 @@
+{
+  "name": "creditsteps",
+  "version": "2.0.0",
+  "description": "Personalised credit improvement planner, what-if payment simulator, and multi-card repayment tool for Indian users. Educational prototype with no external dependencies.",
+  "main": "server.js",
+  "private": false,
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "sync": "node scripts/sync-dist.js",
+    "test": "node --test tests.js",
+    "check": "node scripts/sync-dist.js --check && node --test tests.js"
+  },
+  "keywords": [
+    "fintech",
+    "credit-score",
+    "credit-utilisation",
+    "repayment-planner",
+    "india",
+    "personal-finance",
+    "vanilla-js",
+    "nodejs"
+  ],
+  "author": "Prathamesh Tukaram Chaudhari",
+  "license": "MIT"
+}
