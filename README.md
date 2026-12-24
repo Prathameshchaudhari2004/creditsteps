@@ -240,8 +240,8 @@ Additional static & unit checks verified:
 
 ## 15. Deployment & Repository Links
 
-- **Live Demo (GitHub Pages):** *(Add your published GitHub Pages URL here after deploying from the `docs/` folder — e.g. via Settings → Pages → Source: `Deploy from a branch`, Branch: `main`, Folder: `/docs`.)*
-- **Source Repository:** *(Add your public `creditsteps` repository URL after pushing.)*
+- **Live Demo (GitHub Pages):** https://prathameshchaudhari2004.github.io/creditsteps/
+- **Source Repository:** https://github.com/Prathameshchaudhari2004/creditsteps
 
 ### Official References
 
